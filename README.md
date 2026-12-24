@@ -1,4 +1,3 @@
-
 <div style="border: 1px solid #30363d; border-radius: 8px; padding: 24px 28px;">
 
 <p align="left">
@@ -26,6 +25,7 @@ My primary interests include <strong>Backend Engineering, System Design, Databas
 <p align="left">
 I am building <a href="https://r0-ide.vercel.app/">r0</a>, an AI-powered desktop IDE designed to improve developer workflows. It supports AI-assisted development and GitHub Commit &amp; Push directly through the editor interface or terminal.
 </p>
+
 <p align="left">
 I also built a <a href="https://github.com/Adshkumar/React-Native-Finance-App">Finance Tracker</a> focused on transaction management, budgeting, account management, and financial insights, along with an <a href="https://adarsh-interviewai.vercel.app/">AI Interview Preparation Platform</a> designed to assist with interview preparation and resume analysis.
 </p>
@@ -36,6 +36,10 @@ My other work includes an <a href="https://uber-psi-three.vercel.app/">Uber Back
 
 <p align="left">
 I am continuously improving my understanding of system design, database internals, distributed systems, and cloud infrastructure while practicing Data Structures &amp; Algorithms and building projects that connect theory with practical engineering.
+</p>
+
+<p align="left">
+I also share my engineering learnings through <a href="https://adshkumar.is-a.dev/articles">technical articles and engineering blogs</a>, exploring AI and Large Language Models, Transformer architectures, backend engineering, networking protocols, distributed systems, database internals, and the design decisions behind reliable production software.
 </p>
 
 <p align="left">
