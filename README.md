@@ -30,9 +30,9 @@ I am building <a href="https://r0-ide.vercel.app/">r0</a>, an AI-powered desktop
 I also built a <a href="https://github.com/Adshkumar/React-Native-Finance-App">Finance Tracker</a> focused on transaction management, budgeting, account management, and financial insights, along with an <a href="https://adarsh-interviewai.vercel.app/">AI Interview Preparation Platform</a> designed to assist with interview preparation and resume analysis.
 </p>
 
-<p align="left">
+<!-- <p align="left">
 My other work includes an <a href="https://uber-psi-three.vercel.app/">Uber Backend System</a>, exploring ride-booking workflows, driver assignment, authentication, and real-time communication.
-</p>
+</p> -->
 
 <p align="left">
 I am continuously improving my understanding of system design, database internals, distributed systems, and cloud infrastructure while practicing Data Structures &amp; Algorithms and building projects that connect theory with practical engineering.
