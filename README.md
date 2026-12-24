@@ -1,8 +1,8 @@
 <div style="border: 1px solid #30363d; border-radius: 8px; padding: 24px 28px;">
 
-<p align="left">
+<!-- <p align="left">
 <code>@Adshkumar (Adarsh Kumar)</code>
-</p>
+</p> -->
 
 <p align="left">
 <a href="https://www.linkedin.com/in/adarsh-kumar62041/">LinkedIn</a> &nbsp;·&nbsp;
